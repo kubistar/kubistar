@@ -61,7 +61,7 @@ Here are some ideas to get you started:
   <img src="https://img.shields.io/badge/github actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white">
   <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white">
 
-  [![N+1부터 영속성 컨텍스트까지, 직접 재현하는 JPA 5주 챌린지 2기 크루 03 우승](https://dingco.net/api/challenges/awards/d7c20827-eb50-4bef-8ecb-bf0e7fe364e8/badge.svg)](https://dingco.net/challenges/hall-of-fame#award-1ca175bb-9ef1-4529-9d3b-d684d22a6717)
+ <!-- [![N+1부터 영속성 컨텍스트까지, 직접 재현하는 JPA 5주 챌린지 2기 크루 03 우승](https://dingco.net/api/challenges/awards/d7c20827-eb50-4bef-8ecb-bf0e7fe364e8/badge.svg)](https://dingco.net/challenges/hall-of-fame#award-1ca175bb-9ef1-4529-9d3b-d684d22a6717) -->
 </div>
 
 ### 🕹️Github Activity
